@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "coursework": {
+      "command": "python3",
+      "args": ["Week_08_Dissecting/mcp/server.py"],
+      "description": "List the coursework weeks in this repository.",
+      "exposure": "direct"
+    }
+  }
+}
