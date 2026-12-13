@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: your report shows some reduction of effort (human interactions, corrections), and that some qualities of ADR improved; issues can be resolved by refining the skill; basically what we want from a skill - once I spend a lengthy session doing a task, I can persist the lessons learnt as a skill, so that next time I spend less time and typing to solve similar task, resulting in less interactions and less complex prompts; it does not work for everything in every situation; the skill nicely decribes the workflow - it could also use some explicit quality checklist; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, so nice; nice touch about .git cleanup
+
+## Task 2
+- Awarded: 0.5b
+- Commentary: for source code, it would have been more interesting to employ AST-aware chunking approach; when using line-based chunking approach, it is nice that you enabled some overlap to avoid losing context-based information; you could also handle non-code files - they may contain interesting context as well
+
+## Task 3
+- Awarded: 1.75b
+- Commentary: an embedder model is a great choice for this task; npz for storage is okay, but a vector database would have been more interesting
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best, so nice
+
+## Task 5
+- Awarded: 1b
+- Commentary: nice that your setup mostly worked; also that you analyzed failing cases and went an extra mile to correct them
+
+## Bonus 1
+- Awarded: 0.75b
+- Commentary: you are correct about going for dependency retrieval first - thought that is not specific to this repository; similarity-based retrieval can be used in addition to this e.g. to enforce repository-level consistency; also nice that you include a feedback loop
