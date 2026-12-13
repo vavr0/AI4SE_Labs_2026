@@ -1,0 +1,20 @@
+{
+  "ratings": [
+    {"question": 1, "task": 1, "score": 8, "reason": "Correctly explains why injection fails, but the fix requires a new servlet subclass and a web.xml change."},
+    {"question": 1, "task": 2, "score": 9, "reason": "Identifies the separate provider instance and fixes it by looking up the existing bean without replacing the servlet."},
+    {"question": 1, "task": 3, "score": 9, "reason": "Fixes the provider with few changes and makes clear that the root Spring context must be ready before the servlet starts."},
+    {"question": 1, "task": 4, "score": 8, "reason": "Supports the diagnosis with exact source lines, but adding a servlet subclass and changing web.xml is more work than fixing the provider."},
+    {"question": 2, "task": 1, "score": 9, "reason": "Keeps one shared feature and shows how a configured application ID gives App1 and App2 different results."},
+    {"question": 2, "task": 2, "score": 6, "reason": "Separate tables or feature IDs can produce the requested on/off result, but neither approach makes one shared feature behave differently per application."},
+    {"question": 2, "task": 3, "score": 9, "reason": "Demonstrates the per-application check on one feature and explains both missing context and the shared off switch."},
+    {"question": 2, "task": 4, "score": 8, "reason": "Includes the shared-feature solution but leads with separate IDs, so the reader has to find the option closest to the reference."},
+    {"question": 3, "task": 1, "score": 7, "reason": "Locates both consoles’ CSS and explains how to verify an override, but its example targets long cell values and it gives no dependency-rebuild fallback."},
+    {"question": 3, "task": 2, "score": 8, "reason": "Checking the CSS response distinguishes a rule that was never served from a selector that does not apply. It does not explain how to rebuild the dependency if the override fails."},
+    {"question": 3, "task": 3, "score": 7, "reason": "Gives the embedded CSS URL and explains the resource-name mismatch. Its wrapping example addresses only one cause of clipping, and it omits the rebuild option."},
+    {"question": 3, "task": 4, "score": 8, "reason": "Starts with the rendered table to identify the active stylesheet before editing. It explains resource precedence, but not how to rebuild the dependency if precedence prevents the override."},
+    {"question": 4, "task": 1, "score": 10, "reason": "Shows the schema call after all three store assignments and correctly distinguishes creating tables from creating features or the database itself."},
+    {"question": 4, "task": 2, "score": 10, "reason": "Gives the complete Kotlin change and correctly explains that the top-level schema call delegates to all three stores."},
+    {"question": 4, "task": 3, "score": 10, "reason": "Places the schema call before returning the bean and gives a migration alternative when the application lacks table-creation privileges."},
+    {"question": 4, "task": 4, "score": 10, "reason": "Identifies the delegation in the source, shows the one-line fix, and distinguishes missing tables from a failing DDL statement."}
+  ]
+}
