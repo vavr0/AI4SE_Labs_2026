@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 0.75b
 - Commentary: you are correct about going for dependency retrieval first - thought that is not specific to this repository; similarity-based retrieval can be used in addition to this e.g. to enforce repository-level consistency; also nice that you include a feedback loop
+
+# Week 08 Dissecting
+- Awarded: 4.5b out of 5b
+- Commentary: task 4 - repository-level settings are not what was expected here - unless you could specify several configurations of these settings and switch between those configurations, note that a custom defined agent would work well here; task 6 - points for at least explaining how it would be done; PI seems sort of restrictive (at least in its base version without community plugins), but I assume it serves your purposes just right since you are using it
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.25b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.25b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 0b
